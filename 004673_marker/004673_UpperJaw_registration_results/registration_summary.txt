@@ -1,0 +1,18 @@
+案例: 004673 (UpperJaw)
+总连通分量数: 2
+成功配准并保存: 1
+跳过配准: 1 (质量不满足要求)
+配准失败: 0
+总处理时间: 71.47秒
+
+原始连通分量 1:
+  状态: 跳过
+  原因: 配准质量不满足要求 (覆盖点比例: 9.79%, MSE: 0.6626)
+
+原始连通分量 2:
+  状态: 成功保存 (重命名为组件 1)
+  原始文件: ./gstest/004673_marker\004673_UpperJaw_registration_results\component_1\original_component.ply
+  变换后文件: ./gstest/004673_marker\004673_UpperJaw_registration_results\component_1\transformed_component.ply
+  覆盖点比例: 94.61%
+  MSE: 0.0040
+
