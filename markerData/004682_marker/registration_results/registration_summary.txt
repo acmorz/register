@@ -1,0 +1,8 @@
+案例: 004682 (UpperJaw)
+Marker文件: 004682_UpperJawmarker.ply
+基础文件: 004682_UpperJaw.ply
+提取出的连通分量数量: 3
+连通分量保存目录: /workspace/resigster/markerData/004682_marker/004682_UpperJaw_components
+总处理时间: 8.28秒
+成功匹配扫描杆数量: 0
+没有匹配成功的数据。
